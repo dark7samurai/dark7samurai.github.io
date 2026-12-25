@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>dark7samurai</title>
+<meta name="description" content="dark7samurai — визитка. Русская и английская версии.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d0d10;
+    --fg: #e8e8e3;
+    --muted: #8a8a92;
+    --accent: #7aa2f7;
+    --border: #2a2a30;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'PT Mono', 'Courier Prime', monospace;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  main { max-width: 640px; width: 100%; text-align: center; }
+  .logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 28px;
+  }
+  .logo img { display: block; width: 100%; max-width: 456px; height: auto; }
+  .motto {
+    color: var(--muted);
+    letter-spacing: 0.12em;
+    border-top: 1px solid var(--border);
+    padding-top: 28px;
+    margin-top: 28px;
+  }
+  .langs {
+    margin-top: 28px;
+    font-size: 1.05rem;
+    letter-spacing: 0.1em;
+  }
+  .langs a {
+    color: var(--fg);
+    text-decoration: none;
+    transition: color .15s;
+  }
+  .langs a:hover { color: var(--accent); }
+  .langs .sep {
+    color: var(--muted);
+    margin: 0 10px;
+  }
+  footer {
+    color: var(--muted);
+    font-size: 0.78rem;
+    text-align: center;
+    margin-top: 28px;
+    border-top: 1px solid var(--border);
+    padding-top: 28px;
+  }
+  footer a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color .15s;
+  }
+  footer a:hover { color: var(--accent); }
+</style>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACABAMAAAAxEHz4AAAAJ1BMVEUAAAD/1U//1U5Pw/dOw/buU1DvU0+AxoOBx4P/1U9Pw/fvU1CBx4RyQu3kAAAACXRSTlMAgJ+An5+An4BrTkMwAAABNklEQVRo3u3VsQ3CMBCF4QgJUbMBLStQsQdLZAAPQE1H74oBaBjAjYdCCOz4rJwvvpNQivd6fn1AYg8Dhq16+2rdgXs1BBBAAAEEEEDAGDjSz9+6AxsaOAw2Qj+gIigAhKABEIIKUBB0gIIgA04PsjMlJMD2RfbkA54SEuCyOEAJDKAZIAQG0AyUBA7QDhQEDtAOTAQWIAQygQUIgUxgAVLA08ClO0AJMwAx4AWAGCgJcwA54NsAOTARZgELAr4J+EfA+hXMP6L1bzQ/SNZH2fwyWV/nBNiNygMlAVzQHWkZEOOoOlQzIMagOdYLAE9YcrW5TyD0X20EwBKe8vXuvoEgX+/z+wEmQu9cCgTd5zNAS3BTIBgBOoIrA8EI0BAcDfQTYjUEEEAAAQQQQMAYuFYbMGzVewM104ETFTPFUQAAAABJRU5ErkJggg==">
+</head>
+<body>
+<main>
+  <div class="logo"><img src="logo.svg" alt="circle, triangle, square, cross — brush-drawn symbols"></div>
+  <p class="motto">✯ Per Aspera Ad Astra ✯</p>
+  <p class="langs"><a href="https://dark7samurai.pro/ru/">RUS</a><span class="sep">·</span><a href="https://dark7samurai.pro/en/">ENG</a></p>
+  <footer>
+    <a href="https://github.com/dark7samurai">dark7samurai</a> © 2026
+  </footer>
+</main>
+</body>
+</html>
