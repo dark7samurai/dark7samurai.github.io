@@ -7,20 +7,20 @@
 <meta name="description" content="dark7samurai — сайт-архив: блог, проекты Нейро-ЭВМ и GitHub.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet">
-<style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style id="theme-v2">
   :root {
-    --bg: #0d0d10;
-    --fg: #e8e8e3;
-    --muted: #8a8a92;
-    --accent: #7aa2f7;
-    --border: #2a2a30;
+    --bg: #0d1117;
+    --fg: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --border: #30363d;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     background: var(--bg);
     color: var(--fg);
-    font-family: 'PT Mono', 'Courier Prime', monospace;
+    font-family: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -28,12 +28,6 @@
     padding: 24px;
   }
   main { max-width: 640px; width: 100%; text-align: center; }
-  .logo {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 28px;
-  }
-  .logo img { display: block; width: 100%; max-width: 456px; height: auto; }
   .name .slash { color: var(--muted); font-weight: 400; }
   .name {
     font-size: 1.7rem;
